@@ -284,7 +284,7 @@ img.mn-idx-thumb { display: none; }
 @keyframes mn-lb-in { from { opacity: 0; } to { opacity: 1; } }
 .mn-lightbox figure { flex: 1 1 auto; min-height: 0; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .mn-lightbox figure img { flex: 1 1 auto; min-height: 0; max-width: 92%; width: auto; height: auto; object-fit: contain; cursor: zoom-out; box-shadow: 0 4px 40px rgba(0, 0, 0, 0.5); }
-.mn-lightbox figcaption { flex: none; margin-top: 14px; padding-bottom: 18px; width: 92%; display: flex; justify-content: space-between; gap: 16px; font-size: 11px; letter-spacing: 0.08em; color: #9a9a9a; }
+.mn-lightbox figcaption { flex: none; margin-top: 14px; padding-bottom: 18px; width: 92%; display: flex; justify-content: center; gap: 16px; font-size: 11px; letter-spacing: 0.08em; color: #9a9a9a; }
 .mn-lightbox figcaption span:last-child { flex: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .mn-lightbox button { position: absolute; border: 0; background: none; color: #fff; cursor: pointer; font-size: 32px; font-weight: 200; line-height: 1; padding: 12px; opacity: 0.5; transition: opacity 0.15s ease; }
 .mn-lightbox button:hover { opacity: 1; }

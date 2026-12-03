@@ -66,14 +66,12 @@
     if (dlg) {
         var figs = Array.prototype.slice.call(document.querySelectorAll('.mn-grid .mn-ph img'));
         var lbImg = dlg.querySelector('figure img');
-        var lbAlt = dlg.querySelector('.lb-alt');
         var lbPos = dlg.querySelector('.lb-pos');
         var idx = 0;
         var render = function () {
             var im = figs[idx];
             lbImg.src = im.src;
             lbImg.alt = im.alt;
-            lbAlt.textContent = im.alt;
             lbPos.textContent = (idx + 1) + ' / ' + figs.length;
         };
         var openLb = function (i) { idx = i; render(); dlg.showModal(); };
